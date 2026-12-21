@@ -1,30 +1,31 @@
-# PGC ECAPS v4.3
+# PGC ECAPS v4.4
 
-Générateur de **Plan Général de Coordination en matière de Sécurité et de Protection de la Santé (PGC SPS)**, structuré selon l'article R.4532-44 du Code du travail, avec les documents de la mission du coordonnateur SPS.
+Générateur de **Plan Général de Coordination en matière de Sécurité et de Protection de la Santé (PGC SPS)**, structuré selon l'article R.4532-44 du Code du travail, avec les documents de la mission du coordonnateur SPS. Application web autonome : un seul fichier `index.html`, sans serveur ni installation.
 
-Application web **autonome** : un seul fichier `index.html`, sans serveur ni installation.
+## Nouveautés de la version 4.4
+
+- Le **planning multi-projets (Gantt)** est désormais tout en haut du tableau de bord.
+- Le **logo ECAPS** remplace l'ancien pictogramme dans l'en-tête de l'application et sert d'icône d'onglet.
 
 ## Fonctions
 
-- PGC en 7 rubriques (administratif, organisation, coordination, sujétions et risques, salubrité, secours, coopération), textes standard modifiables, indices A/B/C, export Word.
-- Documents de mission : registre-journal (recherche, export par entrée ou global), DIUO, comptes rendus de visite, harmonisation des PPSPS, entreprises et contacts.
-- Photos dans les visites, le DIUO et les réunions ; photo du projet sur la page de garde.
-- Planning multi-projets (Gantt) avec changement de projet en un clic.
+- PGC en 7 rubriques, indices A/B/C, export Word.
+- Registre-journal à entrées indépendantes (recherche, export par entrée ou global), DIUO, notes de visite, harmonisation des PPSPS, entreprises et contacts.
+- Photos dans les visites, le DIUO, les comptes rendus et sur la page de garde du PGC.
+- Planning multi-projets avec changement de projet en un clic.
 - Import d'un ancien PGC (PDF ou Word) pour créer un nouveau dossier.
-- Sauvegarde / restauration de tous les projets en un fichier.
+- Sauvegarde et restauration de tous les projets en un fichier.
 
 ## Publier sur GitHub Pages
 
-1. Créez un dépôt (par exemple `pgc-ecaps`), puis déposez `index.html` et `README.md` à la racine (fichier `.nojekyll` facultatif).
-2. *Settings → Pages* : source **Deploy from a branch**, branche `main`, dossier `/ (root)`.
-3. Adresse : `https://<votre-compte>.github.io/pgc-ecaps/`.
+1. Créez un dépôt, puis déposez `index.html`, `README.md` et `.nojekyll` à la racine.
+2. *Settings → Pages* : **Deploy from a branch**, branche `main`, dossier `/ (root)`.
+3. Adresse : `https://<votre-compte>.github.io/<dépôt>/`.
 
-> ⚠️ Un dépôt public rend l'application visible de tous. Les données saisies restent dans le navigateur de l'utilisateur et ne sont pas envoyées au dépôt, mais n'y déposez jamais de fichiers de projet (`.pgc.json`, sauvegardes) ni de documents de chantier.
+> Un dépôt public rend l'application visible de tous. Les données saisies restent dans le navigateur de l'utilisateur et ne sont pas envoyées au dépôt. Ne déposez jamais de fichiers de projet (`.json`) ni de sauvegarde.
 
-## Données et limites
+## Données
 
-- Les données sont stockées dans le navigateur (`localStorage`), par appareil et par adresse web. Utilisez **Enregistrer le projet** ou **Sauvegarde complète** régulièrement.
-- Changer d'adresse web (par ex. passer d'un fichier local à GitHub Pages) donne un nouvel espace de stockage vide : restaurez alors une sauvegarde complète.
-- La lecture des PDF (import d'un ancien PGC) charge une bibliothèque depuis internet (cdnjs).
+Les données sont stockées dans le navigateur, par appareil et par adresse web. Changer d'adresse donne un espace vide : faites d'abord « Sauvegarde complète » dans la version actuelle, puis « Restaurer » sur la nouvelle adresse. La lecture des PDF (import) charge une bibliothèque depuis internet (cdnjs).
 
-© ECAPS — usage interne.
+© ECAPS
